@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Expense - SmartTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-bg">
+  <nav class="navbar">
+    <div class="logo">💰 SmartTrack</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="add.html" class="active">Add Expense</a></li>
+      <li><a href="report.html">Report</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="form-section">
+    <h2>Add Your Expense 💵</h2>
+    <form id="expense-form">
+      <input type="text" id="title" placeholder="Expense Title" required>
+      <input type="number" id="amount" placeholder="Amount (₹)" required>
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="Food">🍔 Food</option>
+        <option value="Travel">🚗 Travel</option>
+        <option value="Shopping">🛍️ Shopping</option>
+        <option value="Bills">💡 Bills</option>
+        <option value="Other">🧾 Other</option>
+      </select>
+      <button type="submit" class="btn">Add Expense</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 SmartTrack | Made with 💙 by Vinothini</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
